@@ -1,0 +1,20 @@
+# Versions used in the Kaggle run (2x Tesla T4, Python 3.13.16).
+# Most are preinstalled on Kaggle; the notebook checks them in CELL 1.
+torch==2.11.0  # Kaggle build 2.11.0+cu130
+transformers==5.20.2
+tokenizers==0.23.3
+accelerate==1.15.0
+huggingface_hub==1.33.0
+sentence-transformers==5.7.0
+safetensors==0.8.0
+numpy==2.1.3
+scipy==1.16.3
+scikit-learn==1.6.1
+umap-learn==0.5.12
+networkx==3.7
+pandas==2.3.3
+matplotlib==3.10.0
+tiktoken==0.14.0
+lm-format-enforcer==0.11.3  # needs the one-line import patch in notebook cell "REPAIR 17E"
+interegular==0.3.3
+packaging==26.3
