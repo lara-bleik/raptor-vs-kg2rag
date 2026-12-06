@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-17T16:59:51.148790+00:00",
+  "article_id": "63442",
+  "summary_configuration": "raptor_summary_pilot_v1",
+  "assessment_type": "assistant-assisted source comparison",
+  "human_review_status": "pending",
+  "selection": "first four source-ordered groups; not a random audit",
+  "observations": [
+    {
+      "group_id": 0,
+      "summary_cache_key": "368e2f7e4a724b663e43278e53537ce2e7d25278d5196e4ae770b452c535373f",
+      "issues": [
+        "Conflates offices and shaft-barracks events.",
+        "Adds unsupported motivations and event transitions."
+      ]
+    },
+    {
+      "group_id": 1,
+      "summary_cache_key": "350f530c753634ceaf8793bbd6e0fa2814fcbc49911af8c600360175b2eb8023",
+      "issues": [
+        "Misattributes the Acoustix explanation.",
+        "Reverses which business benefits from the new ore vein.",
+        "Invents refusal of a laboratory visit."
+      ]
+    },
+    {
+      "group_id": 2,
+      "summary_cache_key": "58169761bb7abf63937cdb0b2968d1fff7ba11f2336c8ab76feadc06695919eb",
+      "issues": [
+        "Invents Grannie offering a formula and Baker refusing it.",
+        "Moves the window-mounted device to Baker's desk.",
+        "Confuses the cause of the fever with its countermeasure."
+      ]
+    },
+    {
+      "group_id": 3,
+      "summary_cache_key": "65fbd9e282f16d6dfaaff83e32a5c5878825413853b9d31afa9989c7f99670ac",
+      "issues": [
+        "Invents the bird leading the narrator to the eyrie.",
+        "Confuses a real cockatoo with a projected image."
+      ]
+    }
+  ],
+  "interpretation": "Development observations only. Not an unbiased estimate of summary-error frequency."
+}

@@ -1,0 +1,28 @@
+{
+  "version": "kg_triples_pilot_v3",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "max_new_tokens": 256,
+  "max_facts": 4,
+  "do_sample": false,
+  "schema": [
+    "subject",
+    "relation",
+    "object"
+  ],
+  "retry_policy": "none",
+  "input_preprocessing": "collapse whitespace; retain original source",
+  "provenance": "source chunk ID attached by code",
+  "adaptation": "Qwen, JSON output, generic examples, and four-fact cap; inspired by KG2RAG's example-guided triple extraction",
+  "system_prompt": "Extract informative subject-relation-object triples from the passage. Include explicitly stated names, occupations, aliases, locations, properties, and actions. Keep relationships in the correct direction and preserve negation. Use only information in the passage. Return a JSON array with at most 4 objects. Each object contains exactly \"subject\", \"relation\", and \"object\", all strings. Do not include quotations, explanations, or Markdown.\n\nExample passage: Leila Haddad is a physicist. Her friends call her Lili.\nExample output: [{\"subject\":\"Leila Haddad\",\"relation\":\"occupation\",\"object\":\"physicist\"},{\"subject\":\"Leila Haddad\",\"relation\":\"nickname\",\"object\":\"Lili\"}]\n\nExample passage: The valley contains cedar trees and wild goats. Omar carried a lantern into the laboratory.\nExample output: [{\"subject\":\"valley\",\"relation\":\"contains\",\"object\":\"cedar trees\"},{\"subject\":\"valley\",\"relation\":\"contains\",\"object\":\"wild goats\"},{\"subject\":\"Omar\",\"relation\":\"carried\",\"object\":\"lantern\"},{\"subject\":\"Omar\",\"relation\":\"entered\",\"object\":\"laboratory\"}]\n\nExtract from the actual passage, not these examples. Do not invent names for unnamed people. If no factual triple can be extracted, return [].",
+  "pilot_node_ids": [
+    "63442:chunk:0004",
+    "63442:chunk:0065",
+    "63442:chunk:0012",
+    "63442:chunk:0059",
+    "63442:chunk:0037",
+    "63442:chunk:0001",
+    "63442:chunk:0033",
+    "63442:chunk:0030"
+  ]
+}

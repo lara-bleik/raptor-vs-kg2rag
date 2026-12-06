@@ -1,0 +1,25 @@
+{
+  "article_id": "63442",
+  "configuration": "kg_constrained_pilot_v1",
+  "assessment": "assistant-assisted; awaiting human review",
+  "sample": "eight development passages; not final evaluation",
+  "observations": [
+    {
+      "chunk_id": "63442:chunk:0065",
+      "issue": "Vegetation/way-ahead relationship direction is reversed."
+    },
+    {
+      "chunk_id": "63442:chunk:0059",
+      "issue": "The image mistaken for Grannie is represented as a statement about Grannie herself, losing the referent."
+    },
+    {
+      "chunk_id": "63442:chunk:0001",
+      "issue": "Interstellar Voice is incorrectly made the actor leaving the offices."
+    },
+    {
+      "chunk_id": "63442:chunk:0030",
+      "issue": "The production condition and loss of charter rights are fragmented into poorly specified relationships."
+    }
+  ],
+  "action": "Preserve raw facts; measure downstream effects."
+}

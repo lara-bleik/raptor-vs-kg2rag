@@ -1,0 +1,122 @@
+[
+  {
+    "article_id": "31736",
+    "chunks": 74,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 103,
+    "execution": "generated",
+    "original_embedding_seconds": 0.542,
+    "this_run_seconds": 0.748,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "63812",
+    "chunks": 74,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 107,
+    "execution": "generated",
+    "original_embedding_seconds": 0.466,
+    "this_run_seconds": 0.667,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "51395",
+    "chunks": 79,
+    "oversized_segments_split": 1,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 101,
+    "execution": "generated",
+    "original_embedding_seconds": 0.465,
+    "this_run_seconds": 0.64,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "51650",
+    "chunks": 84,
+    "oversized_segments_split": 1,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 109,
+    "execution": "generated",
+    "original_embedding_seconds": 0.543,
+    "this_run_seconds": 0.801,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "52855",
+    "chunks": 78,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 108,
+    "execution": "generated",
+    "original_embedding_seconds": 0.516,
+    "this_run_seconds": 0.764,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "30029",
+    "chunks": 68,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 109,
+    "execution": "generated",
+    "original_embedding_seconds": 0.431,
+    "this_run_seconds": 0.626,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "23160",
+    "chunks": 63,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 104,
+    "execution": "generated",
+    "original_embedding_seconds": 0.354,
+    "this_run_seconds": 0.499,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "61285",
+    "chunks": 83,
+    "oversized_segments_split": 1,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 109,
+    "execution": "generated",
+    "original_embedding_seconds": 0.533,
+    "this_run_seconds": 0.767,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "22958",
+    "chunks": 80,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 107,
+    "execution": "generated",
+    "original_embedding_seconds": 0.506,
+    "this_run_seconds": 0.708,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  },
+  {
+    "article_id": "52845",
+    "chunks": 78,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "max_embedding_tokens": 103,
+    "execution": "generated",
+    "original_embedding_seconds": 0.451,
+    "this_run_seconds": 0.62,
+    "source_reconstruction": "PASS",
+    "vector_reload": "PASS"
+  }
+]

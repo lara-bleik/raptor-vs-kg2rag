@@ -1,0 +1,47 @@
+[
+  {
+    "article_id": "63442",
+    "shape": [
+      74,
+      768
+    ],
+    "execution": "fresh_embedding",
+    "this_run_seconds": 0.606,
+    "original_construction_seconds": 0.606,
+    "norm_min": 0.9999999403953552,
+    "norm_max": 1.0000001192092896,
+    "saved_size_kib": 207.21,
+    "cache_reload_check": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/embeddings/63442_0b64bbcb399e6dd8fef2dcec67d4d629ff5339dd0690e6a1dc3f2802501975db.npz"
+  },
+  {
+    "article_id": "51202",
+    "shape": [
+      77,
+      768
+    ],
+    "execution": "fresh_embedding",
+    "this_run_seconds": 0.5971,
+    "original_construction_seconds": 0.5971,
+    "norm_min": 0.9999999403953552,
+    "norm_max": 1.0000001192092896,
+    "saved_size_kib": 215.51,
+    "cache_reload_check": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/embeddings/51202_91b454e8a430fb665a52d5d20fcc137f220717ae3e8b1df1326b35fd4540e41e.npz"
+  },
+  {
+    "article_id": "63097",
+    "shape": [
+      78,
+      768
+    ],
+    "execution": "fresh_embedding",
+    "this_run_seconds": 0.5762,
+    "original_construction_seconds": 0.5762,
+    "norm_min": 0.9999999403953552,
+    "norm_max": 1.0000001192092896,
+    "saved_size_kib": 218.36,
+    "cache_reload_check": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/embeddings/63097_ad16d59a2127bd1723492ee90ff064742a11735c5d169c522d34c3d38ea0ae97.npz"
+  }
+]

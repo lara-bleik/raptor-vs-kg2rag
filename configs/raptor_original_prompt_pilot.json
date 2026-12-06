@@ -1,0 +1,16 @@
+{
+  "version": "raptor_original_prompt_qwen_pilot_v1",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "dtype": "float16",
+  "max_new_tokens": 192,
+  "do_sample": false,
+  "num_beams": 1,
+  "prompt_source": "https://github.com/parthsarthi03/raptor/blob/master/raptor/SummarizationModels.py",
+  "adaptations": [
+    "Qwen2.5-3B-Instruct replaces the original summarizer",
+    "Qwen chat template",
+    "Greedy decoding",
+    "192 Qwen-token output cap"
+  ]
+}

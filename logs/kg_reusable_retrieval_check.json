@@ -1,0 +1,9 @@
+{
+  "seed_reproduction": "PASS",
+  "candidate_ranking_reproduction": "PASS",
+  "passage_order_reproduction": "PASS",
+  "reranker_score_reproduction": "PASS",
+  "pilot_article_questions": 17,
+  "next_run": "Flat dense, RAPTOR, adapted KG2RAG at three budgets; no-retrieval once per question",
+  "scope": "Training-split pilot only; not final evaluation"
+}

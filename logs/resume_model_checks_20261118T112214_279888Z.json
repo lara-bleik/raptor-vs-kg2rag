@@ -1,0 +1,9 @@
+{
+  "reader_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "embedding_revision": "d51b22a1dfa8184e9258074e56e2875e50612dca",
+  "reader_device": "cuda:0",
+  "embedding_device": "cuda:1",
+  "saved_vs_reloaded_embedding_cosine": 1.0,
+  "generation_test_answer": "B. In the kitchen drawer",
+  "generation_test": "CHECK OUTPUT"
+}

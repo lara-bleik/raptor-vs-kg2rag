@@ -1,0 +1,12 @@
+{
+  "packaging_version": "26.3",
+  "transformers_version": "5.20.2",
+  "lm_format_enforcer_version": "0.11.3",
+  "interegular_version": "0.3.3",
+  "patch_status": "applied",
+  "old_import": "from transformers.tokenization_utils import PreTrainedTokenizerBase",
+  "new_import": "from transformers import PreTrainedTokenizerBase",
+  "patched_file_sha256": "f320604ddd8cfba0ad78e74a8f6d98d9c87b0d5b7c975cb8fc91d88449bf00aa",
+  "tokenizer_integration": "PASS",
+  "reader_device": "cuda:0"
+}

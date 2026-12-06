@@ -1,0 +1,17 @@
+{
+  "version": "evidence_packing_v1",
+  "budgets": [
+    512,
+    1024,
+    2048
+  ],
+  "tokenizer_model": "Qwen/Qwen2.5-3B-Instruct",
+  "tokenizer_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "ranking": "descending cosine similarity; source order breaks ties",
+  "duplicates": "remove exact duplicate text",
+  "overflow": "skip non-fitting unit and continue",
+  "truncation": false,
+  "label_format": "[{unit_id}]\\n{text}",
+  "separator": "\\n\\n",
+  "count_labels_and_separators": true
+}

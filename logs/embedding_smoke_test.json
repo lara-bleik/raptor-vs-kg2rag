@@ -1,0 +1,45 @@
+{
+  "configuration": {
+    "model_id": "sentence-transformers/multi-qa-mpnet-base-cos-v1",
+    "revision": "d51b22a1dfa8184e9258074e56e2875e50612dca",
+    "device": "cuda:1",
+    "dtype": "torch.float32",
+    "embedding_dimension": 768,
+    "sentence_transformer_max_seq_length": 512,
+    "tokenizer_model_max_length": 512,
+    "enforced_max_tokens_including_special_tokens": 512,
+    "pooling": [
+      {
+        "embedding_dimension": 768,
+        "pooling_mode": "mean",
+        "include_prompt": true
+      }
+    ],
+    "normalize_embeddings": true,
+    "oversized_input_policy": "Raise an error; never silently truncate"
+  },
+  "vector_shape": [
+    4,
+    768
+  ],
+  "vector_norms": [
+    1.0,
+    1.0,
+    1.0,
+    0.9999999403953552
+  ],
+  "similarity_scores": [
+    0.8109294772148132,
+    0.09230990707874298,
+    0.06435311585664749
+  ],
+  "best_passage": "Mira put the red notebook inside the kitchen drawer.",
+  "retrieval_check": "PASS",
+  "normalization_check": "PASS",
+  "question": "Where did Mira put the red notebook?",
+  "passages": [
+    "Mira put the red notebook inside the kitchen drawer.",
+    "The football team won its final match on Sunday.",
+    "Heavy snow delayed flights at the airport."
+  ]
+}

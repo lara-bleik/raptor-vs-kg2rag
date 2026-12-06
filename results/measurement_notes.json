@@ -1,0 +1,6 @@
+{
+  "latency": "Retrieval plus generation is a component sum, not full end-to-end wall time. Packing and disk I/O excluded. Retrieval is measured once per question and reused across budgets; no timing repetitions.",
+  "index_cost": "Component sums exclude downloads, model loading, chunking, and some file I/O. Flat passage embeddings are shared by all methods. KG includes both constrained-decoding setup and generation.",
+  "memory": "Reader allocated memory is for GPU 0, not total memory across the reader, embedder, and reranker.",
+  "review_status": "Examples exported; semantic review not yet completed"
+}

@@ -1,0 +1,30 @@
+{
+  "splits": {
+    "train": {
+      "raw_records": 300,
+      "unique_articles": 150,
+      "unique_questions": 2523,
+      "exact_duplicate_questions_removed": 0,
+      "difficult_questions": 1251,
+      "questions_per_article_min": 11,
+      "questions_per_article_max": 20
+    },
+    "dev": {
+      "raw_records": 230,
+      "unique_articles": 115,
+      "unique_questions": 2086,
+      "exact_duplicate_questions_removed": 0,
+      "difficult_questions": 1065,
+      "questions_per_article_min": 13,
+      "questions_per_article_max": 20
+    }
+  },
+  "train_dev_article_id_overlap": 0,
+  "train_dev_normalized_text_overlap": 0,
+  "option_mapping": {
+    "1": "A",
+    "2": "B",
+    "3": "C",
+    "4": "D"
+  }
+}

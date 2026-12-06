@@ -1,0 +1,40 @@
+[
+  {
+    "article_id": "51202",
+    "nodes_by_level": {
+      "0": 77,
+      "1": 14,
+      "2": 3
+    },
+    "total_nodes": 94,
+    "new_summary_calls": 17,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 65.233,
+    "summary_input_tokens": 9239,
+    "summary_output_tokens": 1312,
+    "this_run_wall_seconds": 65.648,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "63097",
+    "nodes_by_level": {
+      "0": 78,
+      "1": 16,
+      "2": 3
+    },
+    "total_nodes": 97,
+    "new_summary_calls": 19,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 69.35,
+    "summary_input_tokens": 9429,
+    "summary_output_tokens": 1409,
+    "this_run_wall_seconds": 69.776,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  }
+]

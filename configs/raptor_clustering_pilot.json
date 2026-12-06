@@ -1,0 +1,18 @@
+{
+  "version": "raptor_global_local_v1",
+  "reduction_dimension": 10,
+  "membership_threshold": 0.1,
+  "max_clusters_exclusive": 50,
+  "bic_seed": 224,
+  "gmm_membership_seed": 0,
+  "umap_seed": 224,
+  "umap_metric": "cosine",
+  "local_neighbors": 10,
+  "gmm_covariance_type": "full",
+  "gmm_reg_covar": 1e-06,
+  "gmm_max_iter": 100,
+  "gmm_n_init": 1,
+  "unassigned_policy": "assign highest-posterior component and log",
+  "tiny_global_policy": "one group when n <= dimension + 1",
+  "reference": "https://github.com/parthsarthi03/raptor/blob/master/raptor/cluster_utils.py"
+}

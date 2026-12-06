@@ -1,0 +1,19 @@
+{
+  "run_key": "105e6a33bbe8486af12d0140992527b6e79734c515aa5217accfff0e674a33ed",
+  "verified_answer_records": 1770,
+  "questions": 177,
+  "articles": 10,
+  "invalid_answers": 0,
+  "completeness_check": "PASS",
+  "evidence_reconstruction_check": "PASS",
+  "evidence_budget_check": "PASS",
+  "answer_scoring_check": "PASS",
+  "bootstrap": {
+    "method": "Paired bootstrap resampling articles",
+    "replicates": 10000,
+    "seed": 20261122,
+    "confidence_level": 0.95,
+    "limitation": "Only 10 independent articles; intervals may be unstable"
+  },
+  "interval_note": "Percentile article-cluster bootstrap for question-weighted accuracy. Paired differences use identical article draws. Only 10 articles; intervals are approximate and unadjusted for multiple comparisons."
+}

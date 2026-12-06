@@ -1,0 +1,45 @@
+{
+  "articles": [
+    {
+      "article_id": "51202",
+      "passages": 77,
+      "new_calls_this_run": 77,
+      "cached_calls_this_run": 0,
+      "validation_failures": 0,
+      "possible_cutoffs": 0,
+      "records_with_rejected_items": 13,
+      "valid_empty_arrays": 4,
+      "schema_complete_passages_with_triples": 60,
+      "schema_complete_triples": 187,
+      "original_generation_seconds_sum": 648.937,
+      "original_constraint_setup_seconds_sum": 302.297,
+      "input_tokens_sum": 12739,
+      "output_tokens_sum": 7492,
+      "this_run_wall_seconds": 963.772,
+      "quality_status": "Provisional extractor; schema validity is not factual accuracy",
+      "cost_note": "Original call totals include cached calls for this configuration. Earlier prompt-development trials are separate development costs.",
+      "saved_file": "/kaggle/working/lara_rag_final/graphs/51202_extractions_aaad87ef486fc01eda10c14fcc02d67251f212808f25705c9ef8269785b6c325.json"
+    },
+    {
+      "article_id": "63097",
+      "passages": 78,
+      "new_calls_this_run": 78,
+      "cached_calls_this_run": 0,
+      "validation_failures": 0,
+      "possible_cutoffs": 0,
+      "records_with_rejected_items": 6,
+      "valid_empty_arrays": 2,
+      "schema_complete_passages_with_triples": 70,
+      "schema_complete_triples": 239,
+      "original_generation_seconds_sum": 740.027,
+      "original_constraint_setup_seconds_sum": 312.819,
+      "input_tokens_sum": 12793,
+      "output_tokens_sum": 8436,
+      "this_run_wall_seconds": 1066.298,
+      "quality_status": "Provisional extractor; schema validity is not factual accuracy",
+      "cost_note": "Original call totals include cached calls for this configuration. Earlier prompt-development trials are separate development costs.",
+      "saved_file": "/kaggle/working/lara_rag_final/graphs/63097_extractions_04eecb079c64c8fb3ddd3ca9dc5ff17098bdaf39c7ed39b5ebc34508a2f1d8f5.json"
+    }
+  ],
+  "total_wall_seconds": 2030.084
+}

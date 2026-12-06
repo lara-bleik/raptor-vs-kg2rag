@@ -1,0 +1,222 @@
+[
+  {
+    "article_id": "31736",
+    "nodes_by_level": {
+      "0": 74,
+      "1": 9,
+      "2": 1
+    },
+    "total_nodes": 84,
+    "new_summary_calls": 10,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 2,
+    "original_summary_generation_seconds": 50.224,
+    "summary_input_tokens": 8371,
+    "summary_output_tokens": 982,
+    "clustering_seconds_this_run": 1.041,
+    "summary_embedding_seconds_this_run": 0.134,
+    "warning_count": 0,
+    "this_run_wall_seconds": 51.462,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "63812",
+    "nodes_by_level": {
+      "0": 74,
+      "1": 12,
+      "2": 3
+    },
+    "total_nodes": 89,
+    "new_summary_calls": 15,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 57.615,
+    "summary_input_tokens": 8544,
+    "summary_output_tokens": 1166,
+    "clustering_seconds_this_run": 1.23,
+    "summary_embedding_seconds_this_run": 0.142,
+    "warning_count": 0,
+    "this_run_wall_seconds": 59.064,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "51395",
+    "nodes_by_level": {
+      "0": 79,
+      "1": 11,
+      "2": 1
+    },
+    "total_nodes": 91,
+    "new_summary_calls": 12,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 54.699,
+    "summary_input_tokens": 8753,
+    "summary_output_tokens": 1092,
+    "clustering_seconds_this_run": 1.031,
+    "summary_embedding_seconds_this_run": 0.133,
+    "warning_count": 0,
+    "this_run_wall_seconds": 55.931,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "51650",
+    "nodes_by_level": {
+      "0": 84,
+      "1": 14,
+      "2": 3
+    },
+    "total_nodes": 101,
+    "new_summary_calls": 17,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 1,
+    "original_summary_generation_seconds": 74.516,
+    "summary_input_tokens": 9988,
+    "summary_output_tokens": 1519,
+    "clustering_seconds_this_run": 1.195,
+    "summary_embedding_seconds_this_run": 0.178,
+    "warning_count": 0,
+    "this_run_wall_seconds": 75.979,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "52855",
+    "nodes_by_level": {
+      "0": 78,
+      "1": 13,
+      "2": 3
+    },
+    "total_nodes": 94,
+    "new_summary_calls": 16,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 58.051,
+    "summary_input_tokens": 9196,
+    "summary_output_tokens": 1169,
+    "clustering_seconds_this_run": 1.365,
+    "summary_embedding_seconds_this_run": 0.158,
+    "warning_count": 0,
+    "this_run_wall_seconds": 59.655,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "30029",
+    "nodes_by_level": {
+      "0": 68,
+      "1": 14,
+      "2": 3
+    },
+    "total_nodes": 85,
+    "new_summary_calls": 17,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 59.497,
+    "summary_input_tokens": 8207,
+    "summary_output_tokens": 1219,
+    "clustering_seconds_this_run": 1.292,
+    "summary_embedding_seconds_this_run": 0.167,
+    "warning_count": 0,
+    "this_run_wall_seconds": 61.034,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "23160",
+    "nodes_by_level": {
+      "0": 63,
+      "1": 11,
+      "2": 1
+    },
+    "total_nodes": 75,
+    "new_summary_calls": 12,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 1,
+    "original_summary_generation_seconds": 48.668,
+    "summary_input_tokens": 7111,
+    "summary_output_tokens": 992,
+    "clustering_seconds_this_run": 0.971,
+    "summary_embedding_seconds_this_run": 0.134,
+    "warning_count": 0,
+    "this_run_wall_seconds": 49.834,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "61285",
+    "nodes_by_level": {
+      "0": 83,
+      "1": 17,
+      "2": 4
+    },
+    "total_nodes": 104,
+    "new_summary_calls": 21,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 82.615,
+    "summary_input_tokens": 10235,
+    "summary_output_tokens": 1704,
+    "clustering_seconds_this_run": 1.615,
+    "summary_embedding_seconds_this_run": 0.212,
+    "warning_count": 0,
+    "this_run_wall_seconds": 84.541,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "22958",
+    "nodes_by_level": {
+      "0": 80,
+      "1": 10,
+      "2": 1
+    },
+    "total_nodes": 91,
+    "new_summary_calls": 11,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 1,
+    "original_summary_generation_seconds": 49.206,
+    "summary_input_tokens": 8595,
+    "summary_output_tokens": 977,
+    "clustering_seconds_this_run": 1.029,
+    "summary_embedding_seconds_this_run": 0.137,
+    "warning_count": 0,
+    "this_run_wall_seconds": 50.435,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  },
+  {
+    "article_id": "52845",
+    "nodes_by_level": {
+      "0": 78,
+      "1": 14,
+      "2": 3
+    },
+    "total_nodes": 95,
+    "new_summary_calls": 17,
+    "cached_summary_calls": 0,
+    "possible_cutoffs": 0,
+    "original_summary_generation_seconds": 70.609,
+    "summary_input_tokens": 9008,
+    "summary_output_tokens": 1456,
+    "clustering_seconds_this_run": 1.334,
+    "summary_embedding_seconds_this_run": 0.168,
+    "warning_count": 0,
+    "this_run_wall_seconds": 72.197,
+    "provenance_check": "PASS",
+    "stop_reason": "explicit two-summary-level pilot cap",
+    "quality_status": "Generated summaries; factual accuracy not verified"
+  }
+]

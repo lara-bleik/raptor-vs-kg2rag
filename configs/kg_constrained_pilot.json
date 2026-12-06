@@ -1,0 +1,36 @@
+{
+  "version": "kg_constrained_pilot_v1",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "lmfe_version": "0.11.3",
+  "integration_sha256": "f320604ddd8cfba0ad78e74a8f6d98d9c87b0d5b7c975cb8fc91d88449bf00aa",
+  "schema": {
+    "type": "array",
+    "minItems": 0,
+    "maxItems": 4,
+    "items": {
+      "type": "object",
+      "properties": {
+        "subject": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "object": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "relation",
+        "object"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "max_new_tokens": 384,
+  "do_sample": false,
+  "retry_policy": "none",
+  "source_preprocessing": "collapse whitespace for extraction only"
+}

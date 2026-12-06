@@ -1,0 +1,31 @@
+{
+  "version": "kg_extraction_pilot_v2",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "max_facts": 4,
+  "retry_policy": "none",
+  "schema": [
+    "subject",
+    "relation",
+    "object",
+    "evidence"
+  ],
+  "evidence_validation": "substring after whitespace normalization",
+  "entity_normalization": "strip and collapse whitespace; preserve case",
+  "adaptation": "Qwen extraction with JSON and supporting quotations; not the original KG2RAG extractor configuration",
+  "input_preprocessing": "collapse whitespace for extraction only",
+  "unresolved_pronoun_endpoints": "reject and log",
+  "system_prompt": "Extract factual relationships stated in the passage. Return only a JSON array with up to 4 objects. Each object has exactly these string keys: \"subject\", \"relation\", \"object\", \"evidence\". Include explicit occupations, aliases, locations, properties, and actions. Keep subject and object direction correct. Preserve negation. Copy a short supporting quotation into evidence. Use named entities or descriptive noun phrases, not unresolved pronouns. Do not invent identities, causes, or events. For attributed statements, preserve that they are reported claims. Return [] only when no suitable explicit relationship is present.\n\nExample passage: Nadia Faris is a botanist. Her friends call her Nadi.\nExample output: [{\"subject\":\"Nadia Faris\",\"relation\":\"occupation\",\"object\":\"botanist\",\"evidence\":\"Nadia Faris is a botanist.\"},{\"subject\":\"Nadia Faris\",\"relation\":\"nickname\",\"object\":\"Nadi\",\"evidence\":\"Her friends call her Nadi.\"}]\n\nExtract from the actual user passage only. Do not copy facts from the example. No Markdown or explanation.",
+  "pilot_node_ids": [
+    "63442:chunk:0004",
+    "63442:chunk:0065",
+    "63442:chunk:0012",
+    "63442:chunk:0059",
+    "63442:chunk:0037",
+    "63442:chunk:0001",
+    "63442:chunk:0033",
+    "63442:chunk:0030"
+  ]
+}

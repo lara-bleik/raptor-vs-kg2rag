@@ -1,0 +1,11 @@
+{
+  "version": "shared_chunks_v1",
+  "target_max_tokens": 100,
+  "chunk_tokenizer": "cl100k_base",
+  "boundary_rule": "sentence punctuation followed by whitespace, or blank lines",
+  "oversized_segment_policy": "split at fitting character prefix, prefer whitespace",
+  "overlap": 0,
+  "cleaning": "none; preserve exact original text",
+  "embedding_model_revision": "d51b22a1dfa8184e9258074e56e2875e50612dca",
+  "embedding_max_tokens_including_special_tokens": 512
+}

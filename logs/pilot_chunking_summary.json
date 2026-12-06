@@ -1,0 +1,38 @@
+[
+  {
+    "article_id": "63442",
+    "title": "Double Trouble",
+    "chunks": 74,
+    "mean_chunk_tokens": 90.72,
+    "max_chunk_tokens": 100,
+    "max_embedding_tokens": 108,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "exact_source_reconstruction": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/chunks/63442_93df92400fa0adcb8af137591e69b938e4035f18e804a2e2a4b2e22a7f8e6fab.json"
+  },
+  {
+    "article_id": "51202",
+    "title": "Name Your Symptom",
+    "chunks": 77,
+    "mean_chunk_tokens": 89.81,
+    "max_chunk_tokens": 100,
+    "max_embedding_tokens": 106,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "exact_source_reconstruction": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/chunks/51202_b69425e728180d9ee89d71e7e6faa6bd56f11dac01b6bc3a6b3491c7df2c8355.json"
+  },
+  {
+    "article_id": "63097",
+    "title": "Warrior of Two Worlds",
+    "chunks": 78,
+    "mean_chunk_tokens": 87.88,
+    "max_chunk_tokens": 100,
+    "max_embedding_tokens": 111,
+    "oversized_segments_split": 0,
+    "whitespace_only_chunks": 0,
+    "exact_source_reconstruction": "PASS",
+    "saved_file": "/kaggle/working/lara_rag_final/chunks/63097_73bff97299c3a4608047d732924824d0969d53ba8c17b5b3c12c1151f5fb6ac1.json"
+  }
+]

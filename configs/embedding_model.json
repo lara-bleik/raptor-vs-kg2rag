@@ -1,0 +1,19 @@
+{
+  "model_id": "sentence-transformers/multi-qa-mpnet-base-cos-v1",
+  "revision": "d51b22a1dfa8184e9258074e56e2875e50612dca",
+  "device": "cuda:1",
+  "dtype": "torch.float32",
+  "embedding_dimension": 768,
+  "sentence_transformer_max_seq_length": 512,
+  "tokenizer_model_max_length": 512,
+  "enforced_max_tokens_including_special_tokens": 512,
+  "pooling": [
+    {
+      "embedding_dimension": 768,
+      "pooling_mode": "mean",
+      "include_prompt": true
+    }
+  ],
+  "normalize_embeddings": true,
+  "oversized_input_policy": "Raise an error; never silently truncate"
+}

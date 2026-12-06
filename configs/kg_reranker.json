@@ -1,0 +1,12 @@
+{
+  "model_id": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "dtype": "float32",
+  "device": "cuda:1",
+  "max_pair_tokens": 512,
+  "tree_representation": "DFS-ordered triples",
+  "long_tree_policy": "Non-overlapping windows of complete triples",
+  "window_score_aggregation": "maximum raw logit",
+  "unrepresented_seed_policy": "Rank as a separate original-text candidate",
+  "tie_break": "candidate ID ascending"
+}
